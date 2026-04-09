@@ -1,0 +1,45 @@
+拉仓
+git clone https://github.com/daliziBest/flash-attension.git  （HTTPS地址，拉三方）
+git clone git@github.com:daliziBest/flash-attension.git  （SSH地址）
+绑定远程用ssh
+git remote add origin git@github.com:daliziBest/sgemm.git   （SSH地址）
+合并当前改动到最近一次commit
+git add .          git commit --amend
+修改git时间
+GIT_AUTHOR_DATE="2026-05-22 09:57:24" GIT_COMMITTER_DATE="2026-05-22 09:57:24" git commit  --date="2026-05-22 09:57:24" -m
+GIT_AUTHOR_DATE="2026-01-28 12:04:51" GIT_COMMITTER_DATE="2026-01-28 12:04:51" git commit --amend  --date="2026-01-28 12:04:51"
+ 
+
+
+编译cuda(同时保留该架构的二进制和ptx)
+nvcc -arch=sm_XY  test.cu  -o  test
+列出nvcc支持的所有架构
+--list-gpu-arch
+打印单个线程资源消耗
+--ptxas-options=-v
+保留源码和ptx，sass之间关系
+-lineinfo
+禁止任何编译器优化(方便匹配source和sass代码行)
+-O0
+
+分析cuda性能（导入源码到rep文件中，方便本地profile查看）
+ncu --set full --import-source yes -o test_profile test
+
+
+下载论文
+wget -P .  --user-agent=Lynx https://arxiv.org/pdf/1804.06826
+查看论文引用数，使用必应搜索
+Taming the Titans: A Survey of Efficient LLM Inference Serving    site:https://www.semanticscholar.org/   
+
+
+开启venv
+source myenv/bin/activate
+关闭隔离
+deactivate
+
+
+
+
+
+
+
